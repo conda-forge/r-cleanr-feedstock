@@ -3,7 +3,7 @@
 
 package:
   name: r-cleanr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: be6dd5855ea3a988e577618c17794ba381048c6a70924b5827bc526830a23213
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
